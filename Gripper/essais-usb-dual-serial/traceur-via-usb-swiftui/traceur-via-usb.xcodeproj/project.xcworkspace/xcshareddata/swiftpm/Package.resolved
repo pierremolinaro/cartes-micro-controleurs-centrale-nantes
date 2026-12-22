@@ -1,0 +1,22 @@
+{
+  "originHash" : "fa536526cad4ff58955ef9e590ecf46074004c16ba23215a607230a2028982b3",
+  "pins" : [
+    {
+      "identity" : "swift-package-binaryserialformat",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pierremolinaro/Swift-Package-BinarySerialFormat",
+      "state" : {
+        "revision" : "8b971fcee269ce7e0c1fabdd370158be8dc0de2e"
+      }
+    },
+    {
+      "identity" : "swift-package-binaryserialport",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pierremolinaro/Swift-Package-BinarySerialPort",
+      "state" : {
+        "revision" : "4ae12f4144913591a89d76d5a65e613147621cee"
+      }
+    }
+  ],
+  "version" : 3
+}
